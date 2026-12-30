@@ -1,10 +1,7 @@
 ---
 name: python-scripting
 description: >-
-  Python 3.10+ 现代自动化运维脚本、CLI 命令行工具与批处理工程规范技能。
-  当任务涉及编写 Python 运维/自动化脚本、CLI 命令行工具、批处理任务或 subprocess 子进程调用时自动激活。
-  涵盖 Typer/Click 现代化命令行交互规范、安全 Subprocess 进程调用 (严禁 shell=True, 强制显式 timeout)、
-  pathlib.Path 现代路径与流式文件处理、Linux 标准退出码语义、Loguru/Rich 结构化控制台及轻量并发执行池。
+  Python 3.10+ 自动化运维脚本、Typer CLI、安全 Subprocess (禁 shell=True/强 timeout) 与 pathlib 流式处理规范。当编写 Python 脚本或 CLI 工具时自动激活。
 ---
 
 # Python 3.10+ 现代脚本与 CLI 工具开发规范 (Python Scripting Skill)
